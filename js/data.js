@@ -44,7 +44,6 @@ const PHOTOS = [
 
   /* --- Armée --- */
   { file: "armee/armee-affut.jpg",                title: "À l'affût",                category: "armee",     size: "wide" },
-  { file: "armee/armee-contre-jour.jpg",          title: "Camouflage à contre-jour", category: "armee",     size: "big"  },
   { file: "armee/armee-en-joue.jpg",               title: "En joue",                  category: "armee",     size: "tall" },
   { file: "armee/armee-reglage-casque.jpg",       title: "Ajustement de l'équipement", category: "armee",   size: "wide" },
   { file: "armee/armee-vtt.jpg",                  title: "Patrouille en Sur-Ron",    category: "armee",     size: "tall" },
