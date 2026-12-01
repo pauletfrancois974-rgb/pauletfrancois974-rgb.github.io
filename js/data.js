@@ -58,7 +58,7 @@ const PHOTOS = [
   { file: "armee/armee-veille-brume.jpg",         title: "Veille au-dessus de la brume", category: "armee", size: "wide" },
   { file: "armee/armee-face-centrale.jpg",        title: "Face à la centrale",       category: "armee",     size: "big"  },
   { file: "armee/armee-silhouette-centrale.jpg",  title: "Silhouette sous les panaches", category: "armee", size: "wide" },
-  { file: "armee/armee-pickup-brume.jpg",         title: "Tir depuis le pick-up",    category: "armee",     size: "wide" },
+  { file: "armee/armee-tireur-pickup.jpg",        title: "Visée depuis le pick-up",  category: "armee",     size: "wide" },
   { file: "armee/armee-ram-tireur.jpg",           title: "RAM, poste de tir",        category: "armee",     size: "wide" },
   { file: "armee/armee-ram-equipement.jpg",       title: "Équipement au couchant",   category: "armee",     size: "tall" },
   { file: "armee/armee-cowboy-couchant.jpg",      title: "Cow-boy au couchant",      category: "armee",     size: "wide" },
