@@ -14,7 +14,7 @@
                 "full" = photo sur toute la largeur, en grand.
 
    Catégories disponibles :
-     animalier · vehicule · armee · post-traitement
+     vehicule · armee · post-traitement
 
    👉 Déposez vos fichiers JPG dans le sous-dossier "images/<categorie>"
       puis remplacez les lignes ci-dessous par les vôtres.
