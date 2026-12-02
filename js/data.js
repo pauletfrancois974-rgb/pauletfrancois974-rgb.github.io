@@ -45,6 +45,7 @@ const PHOTOS = [
 
   /* --- Armée --- */
   { file: "armee/armee-affut.jpg",                title: "À l'affût",                category: "armee",     size: "wide" },
+  { file: "armee/armee-fusil-rocher.jpg",         title: "Fusil sur le rocher",      category: "armee",     size: "wide" },
   { file: "armee/armee-reglage-casque.jpg",       title: "Ajustement de l'équipement", category: "armee",   size: "wide" },
   { file: "armee/armee-vtt.jpg",                  title: "Patrouille en Sur-Ron",    category: "armee",     size: "tall" },
   { file: "armee/armee-drone.jpg",                title: "Retour du drone",          category: "armee",     size: "tall" },
@@ -68,6 +69,7 @@ const PHOTOS = [
   { file: "armee/armee-colonne-couloir.jpg",      title: "Colonne d'assaut",         category: "armee",     size: "wide" },
   { file: "armee/armee-embrasure.jpg",            title: "Dans l'embrasure",         category: "armee",     size: "tall" },
   { file: "armee/armee-perfusion.jpg",            title: "Soins d'urgence",          category: "armee",     size: "big"  },
+  { file: "armee/armee-soins-lampe.jpg",          title: "Soins à la lampe",         category: "armee",     size: "wide" },
   { file: "armee/armee-parking-neon.jpg",         title: "Sous le néon",             category: "armee",     size: "tall" },
   { file: "armee/armee-nuit-etoilee.jpg",         title: "Veille sous la Voie lactée", category: "armee",   size: "medium" },
 
