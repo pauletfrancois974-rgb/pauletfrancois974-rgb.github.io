@@ -64,7 +64,6 @@ const PHOTOS = [
   { file: "armee/armee-carriere-crepuscule.jpg",  title: "Carrière au crépuscule",   category: "armee",     size: "wide" },
   { file: "armee/armee-kfc.jpg",                  title: "Pause KFC",                category: "armee",     size: "tall" },
   { file: "armee/armee-vision-nocturne.jpg",      title: "Tir en vision nocturne",   category: "armee",     size: "wide" },
-  { file: "armee/armee-secours-combat.jpg",       title: "Secours au combat",        category: "armee",     size: "big"  },
   { file: "armee/armee-cage-escalier.jpg",        title: "Progression en cage d'escalier", category: "armee", size: "medium" },
   { file: "armee/armee-colonne-couloir.jpg",      title: "Colonne d'assaut",         category: "armee",     size: "wide" },
   { file: "armee/armee-embrasure.jpg",            title: "Dans l'embrasure",         category: "armee",     size: "tall" },
