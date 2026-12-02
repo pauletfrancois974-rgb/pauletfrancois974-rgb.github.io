@@ -7,10 +7,11 @@
                 (organisé par sous-dossier de catégorie)
      title    : titre affiché au survol et en plein écran
      category : une des catégories ci-dessous (en minuscules)
-     size     : forme de la tuile -> "" | "wide" | "tall" | "big" | "medium"
+     size     : forme de la tuile -> "" | "wide" | "tall" | "big" | "medium" | "full"
                 (laisser "" pour une tuile standard). C'est une préférence :
                 la galerie ajuste d'elle-même quelques tuiles pour ne jamais
                 laisser de case vide, quel que soit le filtre ou l'écran.
+                "full" = photo sur toute la largeur, en grand.
 
    Catégories disponibles :
      animalier · vehicule · armee · post-traitement
@@ -52,11 +53,11 @@ const PHOTOS = [
   { file: "armee/armee-patrouille-utv.jpg",       title: "Patrouille en tout-terrain", category: "armee",   size: "wide" },
   { file: "armee/armee-tir-couche.jpg",           title: "Tir couché",               category: "armee",     size: "wide" },
   { file: "armee/armee-carriere-poste.jpg",       title: "En position dans la carrière", category: "armee", size: "wide" },
-  { file: "armee/armee-pret-au-tir.jpg",          title: "Prêt au tir",              category: "armee",     size: "big"  },
+  { file: "armee/armee-pret-au-tir.jpg",          title: "Prêt au tir",              category: "armee",     size: "full" },
   { file: "armee/armee-tir-trepied.jpg",          title: "Tir sur trépied",          category: "armee",     size: "wide" },
   { file: "armee/armee-vision-nocturne-brume.jpg",title: "Dans la brume du matin",   category: "armee",     size: "wide" },
   { file: "armee/armee-veille-brume.jpg",         title: "Veille au-dessus de la brume", category: "armee", size: "wide" },
-  { file: "armee/armee-face-centrale.jpg",        title: "Face à la centrale",       category: "armee",     size: "big"  },
+  { file: "armee/armee-face-centrale.jpg",        title: "Face à la centrale",       category: "armee",     size: "full" },
   { file: "armee/armee-silhouette-centrale.jpg",  title: "Silhouette sous les panaches", category: "armee", size: "wide" },
   { file: "armee/armee-tireur-pickup.jpg",        title: "Visée depuis le pick-up",  category: "armee",     size: "wide" },
   { file: "armee/armee-ram-tireur.jpg",           title: "RAM, poste de tir",        category: "armee",     size: "wide" },

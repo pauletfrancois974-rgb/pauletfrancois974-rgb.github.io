@@ -51,6 +51,7 @@
       big:  "(max-width: 860px) 50vw, (max-width: 1376px) 50vw, 624px",
       tall: "(max-width: 860px) 50vw, (max-width: 1376px) 33vw, 410px",
       medium: "(max-width: 860px) 50vw, (max-width: 1376px) 50vw, 624px",
+      full: "(max-width: 1376px) 100vw, 1264px",
       "":   "(max-width: 860px) 50vw, (max-width: 1376px) 33vw, 410px",
     };
 
@@ -123,7 +124,7 @@
      d'autres formes pour certaines tuiles et on garde la disposition sans
      trou qui s'écarte le moins des formes choisies dans data.js. */
   function packGrid(grid) {
-    const TILE_SHAPES = ["", "wide", "tall", "big", "medium"];
+    const TILE_SHAPES = ["", "wide", "tall", "big", "medium", "full"];
     grid.querySelectorAll(".tile").forEach((t) => {
       t.style.gridColumn = "";
       t.style.gridRow = "";
@@ -174,6 +175,7 @@
     for (let pass = 0; pass < 6 && best.cost > 1e-6; pass++) {
       let improved = false;
       for (let i = 0; i < sizes.length; i++) {
+        if (pref[i] === "full") continue; // pleine largeur : choix imposé, jamais réduit
         for (const s of TILE_SHAPES) {
           if (s === sizes[i]) continue;
           const trial = sizes.slice();
