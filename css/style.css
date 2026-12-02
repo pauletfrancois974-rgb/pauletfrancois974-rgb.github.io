@@ -194,6 +194,7 @@ ul { list-style: none; }
   object-fit: cover;
   transition: transform 0.9s var(--ease);
 }
+.hero__frame--side img { object-position: 50% 73%; } /* cadre la voiture (bas de la photo hero-2) */
 .hero__frame:hover {
   box-shadow:
     0 35px 70px -15px rgba(0,0,0,0.7),
