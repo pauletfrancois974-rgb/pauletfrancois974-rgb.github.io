@@ -29,7 +29,6 @@ const PHOTOS = [
   { file: "vehicule/vehicule-cayenne-pins.jpg",           title: "Face avant sous les pins",       category: "vehicule", size: "tall" },
   { file: "vehicule/vehicule-cayenne-chapelle-profil.jpg",title: "Profil devant la chapelle",      category: "vehicule", size: ""     },
   { file: "vehicule/vehicule-cayenne-habitacle.jpg",      title: "Habitacle Cayenne",              category: "vehicule", size: "wide" },
-  { file: "vehicule/vehicule-aileron.jpg",        title: "GT3 RS, vue arrière",      category: "vehicule",  size: "wide" },
   { file: "vehicule/vehicule-montelimar.jpg",     title: "Centre Porsche Montélimar",category: "vehicule",  size: ""     },
   { file: "vehicule/vehicule-volant.jpg",         title: "Poste de pilotage",        category: "vehicule",  size: "tall" },
   { file: "vehicule/vehicule-siege.jpg",          title: "Siège Weissach",           category: "vehicule",  size: "tall" },
