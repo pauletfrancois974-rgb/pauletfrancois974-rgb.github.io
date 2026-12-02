@@ -49,7 +49,7 @@ const PHOTOS = [
   { file: "armee/armee-reglage-casque.jpg",       title: "Ajustement de l'équipement", category: "armee",   size: "wide" },
   { file: "armee/armee-vtt.jpg",                  title: "Patrouille en Sur-Ron",    category: "armee",     size: "tall" },
   { file: "armee/armee-drone.jpg",                title: "Retour du drone",          category: "armee",     size: "tall" },
-  { file: "armee/armee-patrouille-utv.jpg",       title: "Patrouille en tout-terrain", category: "armee",   size: "wide" },
+  { file: "armee/armee-patrouille-utv.jpg",       title: "Patrouille en tout-terrain", category: "armee",   size: ""     },
   { file: "armee/armee-tir-couche.jpg",           title: "Tir couché",               category: "armee",     size: "wide" },
   { file: "armee/armee-carriere-poste.jpg",       title: "En position dans la carrière", category: "armee", size: "wide" },
   { file: "armee/armee-pret-au-tir.jpg",          title: "Prêt au tir",              category: "armee",     size: "full" },
