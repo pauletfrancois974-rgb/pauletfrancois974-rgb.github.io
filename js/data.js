@@ -45,10 +45,8 @@ const PHOTOS = [
 
   /* --- Armée --- */
   { file: "armee/armee-affut.jpg",                title: "À l'affût",                category: "armee",     size: "wide" },
-  { file: "armee/armee-en-joue.jpg",               title: "En joue",                  category: "armee",     size: "tall" },
   { file: "armee/armee-reglage-casque.jpg",       title: "Ajustement de l'équipement", category: "armee",   size: "wide" },
   { file: "armee/armee-vtt.jpg",                  title: "Patrouille en Sur-Ron",    category: "armee",     size: "tall" },
-  { file: "armee/armee-tir-polaris.jpg",          title: "Tir depuis le Polaris",    category: "armee",     size: "medium" },
   { file: "armee/armee-drone.jpg",                title: "Retour du drone",          category: "armee",     size: "tall" },
   { file: "armee/armee-patrouille-utv.jpg",       title: "Patrouille en tout-terrain", category: "armee",   size: "wide" },
   { file: "armee/armee-tir-couche.jpg",           title: "Tir couché",               category: "armee",     size: "wide" },
