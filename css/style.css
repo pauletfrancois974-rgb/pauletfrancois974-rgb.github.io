@@ -695,3 +695,19 @@ ul { list-style: none; }
   .hero__title .line > span { transform: none; }
   .reveal, .tile, .hero__meta, .hero__scroll { opacity: 1 !important; transform: none !important; filter: none !important; }
 }
+
+/* ---------- Avis clients (Trustpilot) ---------- */
+.reviews { border-top: 1px solid var(--border); }
+.reviews__box {
+  margin-top: 46px;
+  padding: clamp(28px, 4vw, 48px);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  max-width: 760px;
+}
+.reviews__box .trustpilot-widget { margin-bottom: 26px; }
+/* Masque le lien de secours tant que le widget n'est pas configuré */
+.reviews__box .trustpilot-widget > a { display: none; }
+.reviews__text { color: var(--text-dim); margin: 0 0 26px; max-width: 52ch; }
+.reviews__actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.reviews__star { color: #00b67a; font-size: 1.1em; line-height: 1; }

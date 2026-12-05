@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/style.css?v=20261127" />
+  <link rel="stylesheet" href="css/style.css?v=20261205" />
 </head>
 <body>
 
@@ -86,13 +86,48 @@
     </div>
   </section>
 
+  <!-- ===== Avis clients (Trustpilot) =====
+       Widget officiel Trustpilot (page : fr.trustpilot.com/review/paulmachacz.fr)
+       data-businessunit-id = identifiant de la page Trustpilot. -->
+  <section class="section reviews" id="avis">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Avis clients</span>
+        <h2 class="section-title">Ils m'ont<br>fait confiance</h2>
+      </div>
+
+      <div class="reviews__box reveal">
+        <div class="trustpilot-widget"
+             data-locale="fr-FR"
+             data-template-id="56278e9abfbbba0bdcd568bc"
+             data-businessunit-id="6b14041bf21a16086d86b1fa"
+             data-style-height="52px"
+             data-style-width="100%"
+             data-theme="dark">
+          <a href="https://fr.trustpilot.com/review/paulmachacz.fr" target="_blank" rel="noopener">Trustpilot</a>
+        </div>
+
+        <p class="reviews__text">Vous avez travaillé avec moi ? Votre avis compte et aide d'autres passionnés à me découvrir.</p>
+        <div class="reviews__actions">
+          <a href="https://fr.trustpilot.com/evaluate/paulmachacz.fr" class="btn" target="_blank" rel="noopener">
+            Laisser un avis
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="https://fr.trustpilot.com/review/paulmachacz.fr" class="btn btn--ghost" target="_blank" rel="noopener">
+            <span class="reviews__star">★</span> Voir les avis sur Trustpilot
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== Pied de page / Contact ===== -->
   <footer class="footer" id="contact">
     <div class="container">
       <p class="eyebrow reveal">Travaillons ensemble</p>
       <h2 class="footer__cta reveal">
         Un projet en tête ?<br>
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=paulmachacz.pro@gmail.com" target="_blank" rel="noopener">Contactez-moi par email →</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact.paulmachacz@gmail.com" target="_blank" rel="noopener">Contactez-moi par email →</a>
       </h2>
 
       <div class="footer__grid reveal">
@@ -100,7 +135,7 @@
           <h4>Suivez le travail</h4>
           <div class="footer__socials">
             <a href="https://www.instagram.com/paul.outpost/" target="_blank" rel="noopener">Instagram — @paul.outpost</a>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=paulmachacz.pro@gmail.com" target="_blank" rel="noopener">paulmachacz.pro@gmail.com</a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact.paulmachacz@gmail.com" target="_blank" rel="noopener">contact.paulmachacz@gmail.com</a>
           </div>
         </div>
       </div>
@@ -121,7 +156,9 @@
     <div class="lightbox__cap" data-lb-cap></div>
   </div>
 
-  <script src="js/data.js?v=20261127"></script>
+  <script src="js/data.js?v=20261202"></script>
   <script src="js/main.js?v=20261127"></script>
+  <!-- Trustpilot TrustBox -->
+  <script src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
 </body>
 </html>
