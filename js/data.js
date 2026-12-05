@@ -23,7 +23,7 @@
 const PHOTOS = [
   /* --- Véhicule --- */
   { file: "vehicule/vehicule-pickup-brume.jpg",   title: "Pick-up dans la brume",    category: "vehicule",  size: "tall" },
-  { file: "vehicule/vehicule-cayenne-montagne.jpg",       title: "Cayenne au pied de la montagne", category: "vehicule", size: "big"  },
+  { file: "vehicule/vehicule-cayenne-montagne.jpg",       title: "Cayenne au pied de la montagne", category: "vehicule", size: "full" },
   { file: "vehicule/vehicule-cayenne-chapelle-face.jpg",  title: "Face avant devant la chapelle",  category: "vehicule", size: "tall" },
   { file: "vehicule/vehicule-cayenne-remparts.jpg",       title: "Au pied des remparts",           category: "vehicule", size: "wide" },
   { file: "vehicule/vehicule-cayenne-pins.jpg",           title: "Face avant sous les pins",       category: "vehicule", size: "tall" },
